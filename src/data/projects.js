@@ -17,4 +17,22 @@ export const projects = [
     description: 'Databricks jobs that transform large volumes of data with controlled costs.',
     stack: ['PySpark', 'Databricks'],
   },
+  {
+    title: 'Environmental Monitoring & Regulatory Reporting Pipeline',
+    description:
+      "Built an automated end-to-end data pipeline to ingest, clean, and analyze on-site river lab samples during Colombia's largest dam contingency, delivering reliable compliance reports to environmental authorities.",
+    stack: ['Python', 'Google BigQuery', 'Tableau'],
+  },
+  {
+    title: 'Global Data Catalog & MDM for the United Nations',
+    description:
+      'Contributed to a global data catalog and Master Data Management (MDM) platform for the United Nations, indexing and governing data assets across international missions worldwide.',
+    stack: ['Python', 'Azure Purview', 'Informatica Cloud', 'CKAN', 'Azure Functions'],
+  },
+  {
+    title: 'Enterprise RAG Pipeline for AI Knowledge Retrieval',
+    description:
+      'Maintained a production RAG pipeline processing complex legal and operational documents, powering an AI chatbot for business consultants to query internal processes.',
+    stack: ['Python', 'Luigi', 'Azure AI Search'],
+  },
 ];
